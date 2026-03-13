@@ -1,0 +1,14 @@
+/* diseño de la pagina */
+.contenedor-principal {
+    background-color: #121212;
+    padding: 40px;
+    min-height: 83vh;
+}
+
+#muro {
+    border: 5px solid #1A1A1A;
+    border-radius: 8px;
+    background-color:#242424;
+    color: #ffffff;
+    padding: 20px;
+}
