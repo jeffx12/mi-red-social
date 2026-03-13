@@ -2,7 +2,7 @@
 .contenedor-principal {
     background-color: #121212;
     padding: 40px;
-    min-height: 83vh;
+    min-height: 84vh;
 }
 
 #muro {
@@ -11,4 +11,26 @@
     background-color:#242424;
     color: #ffffff;
     padding: 20px;
+}
+
+.titulo-muro {
+    margin-top: 0;
+    color: #ffffff;
+    font-family: arial, sans-serif;
+}
+
+.estado-muro {
+    font-size: 1.1em;
+    color: #cccccc
+}
+
+.divisor {
+    border-top: 1px solid #333333;
+    margin: 20px 0;
+    height: 0;
+}
+
+.mensaje-vacio {
+    color: #666666;
+    font-style: italic;
 }
