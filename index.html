@@ -3,22 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>proximamente</title>
+    <title>Proximamente</title>
 
     <link rel="stylesheet" href="estilos.css">
 
 </head>
 <body>
+    <nav class="navbar">    
+        <div class="logo" onclick="irAInicio()" style="cursor: pointer;">Proximamente</div>
+        <div class="botones-nav"> 
+            <button class="btn-nav" onclick="mostrarLogin()">Iniciar Secion</button>
+            <button class="btn-nav btn-registro" onclick="mostrarRegistro()">Registrarse</button>
+        </div>
+    </nav>
+
     <div class="contenedor-principal">
         <div id="muro">
-            <h1 class="titulo-muro">Bienvenidos</h1>
+            <h2 class="titulo-muro">Bienvenidos</h2>
+            <p>Selecciona una opcion para continuar</p>
             <p class="divisor"></p>
-
-            <div class="divisor"></div>
-
             <p clas="mensaje-vacio">Aun en desarrollo</p>
         </div>
     </div>
     <script src="practica/practica-de-red-social.js"></script>
+    <div id="bot-container" class="bot-flotante">
+        <div id="globo-ia" class="globo-texto-ia"></div>
+        <div id="Pedrito-bot" class="circulo-bot" onclick="hablarConIA()">🤖</div>
+    </div>
 </body> 
 </html>
