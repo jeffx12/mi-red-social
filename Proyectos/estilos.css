@@ -1,0 +1,173 @@
+/* diseño de la pagina */
+.contenedor-principal {
+    background-color: #121212;
+    padding: 40px;
+    min-height: 84vh;
+}
+
+#muro {
+    border: 5px solid #1A1A1A;
+    border-radius: 8px;
+    background-color:#242424;
+    color: #ffffff;
+    padding: 20px;
+}
+
+.titulo-muro {
+    margin-top: 0;
+    color: #ffffff;
+    font-family: arial, sans-serif;
+}
+
+.estado-muro {
+    font-size: 1.1em;
+    color: #cccccc
+}
+
+.divisor {
+    border-top: 1px solid #333333;
+    margin: 20px 0;
+    height: 0;
+}
+
+.mensaje-vacio {
+    color: #666666;
+    font-style: italic;
+}
+
+/* La barra superior */
+.navbar {
+    display: flex;
+    justify-content: space-between; /* Logo a la izquierda, botones a la derecha */
+    align-items: center;
+    padding: 15px 30px;
+    background-color: #1a1a1a;
+    border-bottom: 1px solid #333;
+}
+
+.logo {
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 1.2rem;
+    font-family: arial, sans-serif;
+}
+
+/* Contenedor de los botones */
+.botones-nav {
+    display: flex;
+    gap: 10px; /* Separacion entre botones */
+}
+
+.btn-nav {
+    background: transparent;
+    color: #ffffff;
+    border: 1px solid #444;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-nav:hover {
+    background: #333;
+}
+
+/* El boton de registro resaltado */
+.btn-registro {
+    background: #ffffff;
+    color: #000;
+}
+
+.btn-registro:hover {
+    background: #ccc;
+}
+
+.logo:hover {
+    color: #cccccc; /* Cambia de color sutilmente al pasar el mouse */
+    transition: 0.2s;
+}
+
+/* Clase única para todos los inputs de la red social */
+.input-muro {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #333;
+    background: #121212;
+    color: #ffffff;
+    box-sizing: border-box; /* Esto es para que el input no se salga del muro */
+}
+
+/* Clase única para los botones de acción */
+.btn-muro {
+    width: 100%;
+    padding: 10px;
+    background: #ffffff;
+    color: #000;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-muro:hover {
+    background: #cccccc;
+}
+
+/* Contenedor principal del asistente */
+.bot-flotante {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index:1000;
+    font-family: Arial, sans-serif;
+}
+
+/* El globo de Pedrito-bot */
+.globo-texto-ia {
+    display: none; /* Se activa con JS */
+    background: #ffffff;
+    color: #000;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    width: 220px;
+    font-size: 0.85rem;
+    line-height: 1.4;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+    position: relative;
+}
+
+/* Triangulo del globo (opcional, para que parezca una viñeta) */
+.globo-texto-ia::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    right: 20px;
+    border-width: 10px 10px 0;
+    border-style: solid;
+    border-color: #ffffff transparent;
+}
+
+/* El circulo del Robot */
+.circulo-bot {
+    background: #ffffff;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 1.6rem;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.circulo-bot:hover {
+    transform: scale(1.1); /* Se hace un poquito más grande al pasar el mouse */
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.4);
+}
