@@ -123,7 +123,9 @@
     bottom: 20px;
     right: 20px;
     z-index:1000;
-    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end; /* Alinea el globo y el bot a la derecha */
 }
 
 /* El globo de Pedrito-bot */
@@ -133,12 +135,13 @@
     color: #000;
     padding: 15px;
     border-radius: 12px;
-    margin-bottom: 12px;
     width: 220px;
     font-size: 0.85rem;
-    line-height: 1.4;
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
-    position: relative;
+
+    position: absolute;
+    bottom: 70px; /* Lo pone justo encima del círculo del bot */
+    right: 0;
 }
 
 /* Triangulo del globo (opcional, para que parezca una viñeta) */
